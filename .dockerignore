@@ -1,0 +1,12 @@
+*
+!args/
+!constants/
+!loader/
+!patterns/
+!phrases/
+!stages/
+!environment.yml
+!label.py
+!api.py
+!entrypoint.sh
+!sample_reports.csv

@@ -1,0 +1,22 @@
+# Direct dependencies (imported by chexpert-labeler)
+bioc
+numpy
+pandas
+tqdm
+
+# API server dependencies
+fastapi
+uvicorn[standard]
+pydantic
+
+# NegBio dependencies (required by the NegBio pipeline)
+bllipparser
+docopt
+JPype1
+lxml
+networkx
+nltk
+pathlib2
+ply
+PyStanfordDependencies
+six
